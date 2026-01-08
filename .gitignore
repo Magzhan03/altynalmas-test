@@ -1,0 +1,71 @@
+# --- Miscellaneous ---
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+
+# --- IntelliJ/Android Studio ---
+*.iml
+*.ipr
+*.iws
+.idea/
+.gradle/
+local.properties
+captures/
+*.jks
+*.keystore
+*.p12
+*.pem
+/android/key.properties
+
+# --- VS Code ---
+.vscode/
+!.vscode/launch.json
+!.vscode/tasks.json
+
+# --- Flutter/Dart ---
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+/build/
+/coverage/
+
+# --- Generated Code (Senior Choice) ---
+# Если ты используешь json_serializable, envied или injectable
+*.g.dart
+*.freezed.dart
+*.config.dart
+
+# --- Secrets (Критически важно) ---
+.env
+.env.*
+! .env.example # Пример файла оставляем для команды
+
+# --- iOS/macoc ---
+**/doc/api/
+**/ios/Flutter/.last_build_id
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/flutter_export_environment.sh
+**/ios/Flutter/App.framework
+**/ios/Flutter/App.podspec
+**/ios/.generated/
+ServiceDeviceAdaptor/
+Pods/
+.symlinks/
+*.xcworkspace
+!**/ios/Runner.xcworkspace # Workspace нужен для сборки
+
+# --- Android ---
+/android/app/debug
+/android/app/profile
+/android/app/release
